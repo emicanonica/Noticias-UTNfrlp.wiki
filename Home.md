@@ -8,6 +8,7 @@
 
 ## --Aplicación:
 
-1. Guardar las img en el dispositivo y visualizarlas desde ahi.
-2. que se pueda scrollear la img.
-3. que se pueda agrandar la img.
+1. hacer que le proceso que mira la url se inicie con el telefono.
+2. Guardar las img en el dispositivo y visualizarlas desde ahi.
+3. que se pueda scrollear la img.
+4. que se pueda agrandar la img.
